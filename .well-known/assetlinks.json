@@ -1,8 +1,18 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.samassivaladji_cmyk.twa",
-        "sha256_cert_fingerprints": ["B8:9A:02:26:A0:FE:27:9F:C7:07:75:0A:44:86:E6:8C:06:DA:6E:BF:E6:C1:3C:73:CB:79:DD:AA:19:89:3D:F6"]
-      }
-    }]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.samassivaladji_cmyk.twa",
+      "sha256_cert_fingerprints": ["B8:9A:02:26:A0:FE:27:9F:C7:07:75:0A:44:86:E6:8C:06:DA:6E:BF:E6:C1:3C:73:CB:79:DD:AA:19:89:3D:F6"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.samassivaladji_cmyk.agent",
+      "sha256_cert_fingerprints": ["EA:A0:E6:3F:F9:8F:C8:6A:2A:18:C0:0A:10:90:AD:8B:3B:4F:E3:08:15:94:94:22:3A:7B:1E:76:F1:76:FF:0C"]
+    }
+  }
+]
