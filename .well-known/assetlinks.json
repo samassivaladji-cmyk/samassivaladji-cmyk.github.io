@@ -38,5 +38,13 @@
       "package_name": "io.github.samassivaladji_cmyk.manipaybusiness",
       "sha256_cert_fingerprints": ["52:2E:0B:B0:D9:AA:04:9A:8A:41:EB:31:06:28:A6:D8:F2:22:3E:60:44:47:47:F6:32:E6:28:28:22:20:CC:6E"]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.samassivaladji_cmyk.manipaymaster",
+      "sha256_cert_fingerprints": ["9A:BB:FF:D5:4E:46:22:BF:20:30:E9:C5:64:87:C4:15:22:E2:B1:3A:95:13:1F:20:2D:EE:EA:7B:7E:FF:FC:04"]
+    }
   }
 ]
